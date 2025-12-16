@@ -1,0 +1,481 @@
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="renderer" content="webkit">
+    <meta name="SiteName" content="网站名称">
+    <meta name="SiteDomain" content="网站域名">
+    <meta name="SiteIDCode" content="政府网站标识码">
+    <meta name="Description" content="描述">
+    <meta name="Keywords" content="宜昌市工程建设、政府采购">
+    <!-- 用于响应式网站,如不是需删除-->
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+    <title>宜昌市公共资源电子交易平台</title>
+    <link rel="stylesheet" href="/TPFront/Template/Default/css/bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="/TPFront/Template/Default/js/lib/chosen/chosen.css">
+    <link rel="stylesheet" href="/TPFront/Template/Default/css/common.css">
+    <link rel="stylesheet" href="/TPFront/Template/Default/css/article.css">
+    <script src="/TPFront/Template/Default/js/lib/jquery.min.js"></script>
+    <script type="text/javascript">
+        //iframe自适应高度
+        function setIframeHeight(ifm) {
+            var subWeb = document.frames ? document.frames["srcBGXX"].document : ifm.contentDocument;
+            if (ifm != null && subWeb != null) {
+                ifm.height = subWeb.body.scrollHeight + 50;
+            }
+        }
+    </script>
+    <!--[if lt IE 9]>
+        <script src="/TPFront/Template/Default/js/lib/respond.min.js"></script>
+    <![endif]-->
+<script src="http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion=487547"></script></head>
+
+<body>
+    <!-- header -->
+    <script type="text/javascript">
+    function Search() {
+        var t = document.getElementById("txtKey").value;
+        if (t.indexOf("<") > -1 || t.indexOf(">") > -1 || t.indexOf("'") > -1 || t.indexOf("_") > -1) {
+            alert("请勿在关键字中输入非法字符!");
+            return;
+        }
+        if (document.all.txtKey.value == "" || document.all.txtKey.value == "请输入关键字") {
+            alert("搜索字段不能为空！");
+        }
+        else {
+            var openUrl = 'http://ggzyjy.yichang.gov.cn/TPFront/showinfo/searchresult.aspx?Epstr3=';
+            openUrl += escape(document.all.txtKey.value);
+            window.open(openUrl, "Search", "", "");
+        }
+
+    }
+    function CheckSearch() {
+        if (event.keyCode == "13") {
+            if (document.all.txtKey.value != "") {
+                Search();
+            }
+            else {
+                alert("搜索字段不能为空！");
+            }
+        }
+    }
+</script>
+<!-- header -->
+<div class="ewb-header2">
+    <div class="container" style="color:#666;position:relative;line-height:27px;">
+        <p>今天是：<span id="riqi">2025年8月14日 星期四</span></p><div style="position:absolute;top:0px;left:220px;"><a href="http://ggzyjyzx.yichang.gov.cn" target="_blank" style="color:#666;">宜昌市公共资源交易中心</a></div>
+    </div></div>
+<div class="ewb-header">
+    <div class="container ewb-banner">
+        <!-- logo -->
+        <div class="ewb-logo"><img src="/TPFront/Template/Default/images/logo.png" alt=""></div>
+        <!-- search -->
+        <div class="ewb-pr clearfix">
+            <div class="ewb-search r">
+                <div class="input-tips ewb-search-txt">
+                    <input class="input-box" type="text" id="txtKey" onkeydown="CheckSearch();">
+                </div>
+                <button class="ewb-search-btn" onclick="Search();"><i></i></button>
+            </div>
+        </div>
+    </div>
+    <!-- nav -->
+    <div class="ewb-nav">
+        <div class="container">
+            <ul class="clearfix">
+                <li class="ewb-nav-item l">
+                    <a href="/TPFront/Template/Default/../../" class="ewb-nav-link active">网站首页</a>
+                </li>
+                <li class="ewb-nav-item l">
+                    <a href="/TPFront/Template/Default/../../zhxx/008003" class="ewb-nav-link">通知公告</a>
+                </li>
+                <li class="ewb-nav-item l">
+                    <a href="/TPFront/Template/Default/../../jyxx" class="ewb-nav-link">交易信息</a>
+                </li>
+                <li class="ewb-nav-item l">
+                    <a href="/TPFront/Template/Default/../../bszn/004001" class="ewb-nav-link">办事指南</a>
+                </li>
+                <li class="ewb-nav-item l">
+                    <a href="/TPFront/Template/Default/../../zcfg" class="ewb-nav-link">政策法规</a>
+                </li>
+                <li class="ewb-nav-item l">
+                    <a href="/TPFront/Template/Default/../../bszn/004004" class="ewb-nav-link">下载中心</a>
+                </li>
+                <li class="ewb-nav-item l">
+                    <a href="/TPFront/Template/Default/../../fwpj" class="ewb-nav-link">服务评价</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+    <!-- 正文 -->
+    <div class="ewb-main">
+        <div class="container ewb-content">
+            <!-- location -->
+            <div class="ewb-location">
+                当前位置：
+                
+                        <a href="/TPFront/">首页</a>
+                        
+                        &gt; <span><a href="/TPFront//jyxx" style="color:#ff6000;">交易信息</a></span>
+                        
+                        &gt; <span><a href="/TPFront//jyxx/003002" style="color:#ff6000;">政府采购</a></span>
+                        
+                        &gt; <span><a href="/TPFront//jyxx/003002/003002001" style="color:#ff6000;">采购公告</a></span>
+                        
+                        &gt; <span><a href="/TPFront//jyxx/003002/003002001/003002001001" style="color:#ff6000;">货物</a></span>
+                        
+            </div>
+            
+                    <div class="ewb-con">
+                        <h2 class="ewb-h">宜昌市中心人民医院2025年第一批云桌面系统采购项目竞争性磋商公告</h2>
+                        <div class="ewb-bar">
+                            <span>
+                                【信息来源：】【信息时间：2025-07-09   阅读次数：
+                                <script src="/TPFront/UpClickTimes.aspx?WebPath=/TPFront/InfoDetail/?InfoID=e70eab7c-2c13-40cb-b0a6-1f583a34af61&amp;CategoryNum=003002001001&amp;infoid=e70eab7c-2c13-40cb-b0a6-1f583a34af61&amp;SiteGuid="></script>196
+                                】【字号 <a class="font-size" href="#" onclick="changeFont('big')">大</a> <a class="font-size" href="#" onclick="changeFont('normal')">中</a> <a class="font-size" href="#" onclick="changeFont('small')">小</a>】<a class="print" href="javascript:void(0)" onclick=" window.print();">【我要打印】</a><a class="close" href="javascript:window.close()">【关闭】</a>
+                            </span>
+                        </div>
+                        <div class="ewb-article" id="mainContent">
+                            <title>Report</title>
+<style type="text/css">
+		.s9e1edd49{Font:12pt 宋体;border:0px;border-top-color:transparent;border-top-style:solid;border-top-width:1px;border-left-color:transparent;border-left-style:solid;border-left-width:1px;border-right-color:transparent;border-right-style:solid;border-right-width:1px;border-bottom-color:transparent;border-bottom-style:solid;border-bottom-width:1px;text-align:left;vertical-align:top;line-height:1.15em;word-wrap:break-word;}
+		</style>
+<table style="border-width: 0px; width: 748px; border-collapse: collapse;" border="0" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr>
+      <td style="border: 0px currentColor; border-image: none; width: 8px; height: 1087px;"></td>
+      <td class="s9e1edd49" style="width: 748px; height: 1087px;" colspan="2">
+      <p class="15" style="padding: 0pt; border: 1pt solid windowtext; border-image: none; line-height: 20pt; -ms-text-autospace: ideograph-numeric; mso-border-top-alt: 0.5000pt solid windowtext; mso-border-right-alt: 0.5000pt solid windowtext; mso-border-bottom-alt: 0.5000pt solid windowtext; mso-border-left-alt: 0.5000pt solid windowtext; mso-pagination: widow-orphan; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">【项目概况】</font></span><span style="font-family: 宋体; font-size: 10.5pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="15" style="padding: 0pt; border: 1pt solid windowtext; border-image: none; line-height: 20pt; text-indent: 28pt; margin-bottom: 5pt; -ms-text-autospace: ideograph-numeric; mso-border-top-alt: 0.5000pt solid windowtext; mso-border-right-alt: 0.5000pt solid windowtext; mso-border-bottom-alt: 0.5000pt solid windowtext; mso-border-left-alt: 0.5000pt solid windowtext; mso-pagination: none; mso-line-height-rule: exactly; mso-margin-bottom-alt: auto;"><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">宜昌市中心人民医院</font><font face="宋体">2025年第一批云桌面系统采购项目</font></span></u><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">的潜在供应商应在</font></span><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">宜昌公共资源电子交易平台</font></span></u><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">获取采购文件，并于</font></span><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">2025年</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">7</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">月</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">21</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">日</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">15</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">点</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">00</font></span></u><u><span style="font-family: 宋体; font-size: 14pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;"><font face="宋体">分</font></span></u><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">（北京时间）前提交响应文件。</font></span><span style="font-family: 宋体; font-size: 10.5pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28.1pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">一、项目基本情况</font></span></b><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></b></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">1、项目编号：YCZ3277-202501-01H</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;">&nbsp;</span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">2、采购计划备案号：420500-2025-01014 </font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;">&nbsp;</span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">3、项目名称：宜昌市中心人民医院2025年第一批云桌面系统采购项目</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">4、采购方式：竞争性磋商</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">5、预算金额：人民币</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">170</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">.00万元</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">6、最高限价：人民币</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">170</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">.00万元</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">7、采购需求：宜昌市中心人民医院拟采购一批云桌面系统。包含：云桌面一体机、桌面云瘦终端、桌面云接入授权软件、万兆交换机。（详见第三章采购需求）</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">8、</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">交货期</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">：合同签订之日起</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">30个工作日</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">。</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">9、本项目（是/否）接受联合体：否</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">11、本项目（是/否）接受合同分包：否</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">12、本项目（是/否）专门面向中小微企业：否 </font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">13、符合条件的小微企业价格扣除优惠为：20%</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28.1pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">二、供应商资格要求：</font></span></b><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></b></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">1、满足《中华人民共和国政府采购法》第二十二条规定，即：</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">（</font><font face="宋体">1）具有独立承担民事责任的能力；</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">（</font><font face="宋体">2）具有良好的商业信誉和健全的财务会计制度；</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">（</font><font face="宋体">3）具有履行合同所必需的设备和专业技术能力；</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">（</font><font face="宋体">4）有依法缴纳税收和社会保障资金的良好记录；</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">（</font><font face="宋体">5）参加政府采购活动前三年内，在经营活动中没有重大违法记录；</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">（</font><font face="宋体">6）法律、行政法规规定的其他条件。</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">2、单位负责人为同一人或者存在直接控股、管理关系的不同投标人，不得参加本项目同一合同项下的政府采购活动。</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">3、为本采购项目提供整体设计、规范编制或者项目管理、监理、检测等服务的，不得再参加本项目的其他招标采购活动。</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">4、通过“信用中国”网站、中国政府采购网查询，供应商未被列入信用记录失信被执行人、重大税收违法案件当事人名单、政府采购严重违法失信行为记录名单。</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 28pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">5、落实政府采购政策需满足的资格要求：本项目为非专门面向中小企业采购，企业划分标准所属行业为“工业”（提供的货物由符合政策要求的中、小、微型企业制造的，应按《政府采购促进中小企业发展管理办法》的规定上传《中小企业声明函》方可享受中小企业扶持政策。）</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 14pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 1.0000;"><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><font face="宋体">供应商在制作响应文件时，应对照上述资格审查条件上传要求提供证明材料的原件彩色扫描件，否则谈判小组和采购人将不予采信。</font></span><span style="font-family: 宋体; font-size: 14pt; font-weight: normal; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">三、获取采购文件</font></span></b><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 14pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">1、时间：</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">从</font><font face="宋体">2025年</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">7</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">月</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">9</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">日至</font><font face="宋体">2025年</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">7</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">月</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">21</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">日</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">15</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">时</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">00</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">分止。</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p class="16" style="line-height: 20pt; text-indent: 14pt; margin-right: 15pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">2、地点：宜昌市公共资源电子交易平台</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 14pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">3、方式：</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">本项目实行网上下载采购文件。供应商须注册成为宜昌公共资源电子交易平台网员后，方可登录至网员专区下载电子招标文件及相关资料，供应商未按规定在网上下载采购文件的，其投标将被拒绝。（具体操作参见《宜昌公共资源电子交易平台投标人（供应商）操作指南》）</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">四、响应文件提交</font></span></b><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">1、开始时间：2025年</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">7</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">月</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">21</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">日</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">14</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">点</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">00</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">分（北京时间）</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">2、截止时间：2025年</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">7</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">月</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">21</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">日</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">15</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">点</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">00</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">分（北京时间）</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">3、地点：</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-shading: rgb(255, 255, 255);"><font face="宋体">通过互联网使用电子营业执照或</font><font face="宋体">CA数字证书或手机CA证书（标证通）登录项目所属电子交易平台，将加密的电子响应文件上传到项目所属区域内的电子响应文件栏目。逾期未完成上传或未按规定加密的响应文件，采购人将拒收。</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly; mso-char-indent-count: 2.0000;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">五、开启</font></span></b><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">1、时间：2025年</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">7</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">月</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">21</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">日</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">15</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">点</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">00</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">分（北京时间）</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">2、地点：本项目采用不见面磋商方式，各供应商无需到现场进行解密及磋商，采购人、采购代理机构在中和金磊工程咨询集团有限公司电子评标室操作系统。解密：在响应文件递交截止时间时，进入“宜昌公共资源电子交易平台”，使用加密其响应文件的电子营业执照或CA数字证书或手机CA证书（标证通），登录“宜昌不见面开标大厅”选择所投标段（包）按系统提示进行在线解密。</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">磋商：登录</font><font face="宋体">“宜昌公共资源电子交易平台”网员专区—政府采购—“谈判/磋商报价”栏目，在对应项目中，关注评审小组通知并及时回复消息。相应操作说明见“宜昌公共资源电子交易平台”—办事指南—操作手册栏目中《宜昌公共资源电子交易平台不见面谈判操作手册（供应商）》。</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">六、公告期限</font></span></b><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">自本公告发布之日起</font><font face="宋体">3个工作日。</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">七、其他补充事宜</font></span></b><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">1、信息发布媒介：宜昌公共资源交易信息网、湖北省政府采购网。</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><b><span style="font-family: 宋体; font-size: 14pt; font-weight: bold; mso-spacerun: &quot;yes&quot;;"><font face="宋体">八、凡对本次采购提出询问，请按以下方式联系</font></span></b><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">1、采购人信息</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">名称：宜昌市中心人民医院</font> </span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">地址：宜昌市夷陵大道</font><font face="宋体">183号</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">联系方式：</font></span><span style="background: rgb(255, 255, 255); font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-highlight: rgb(255, 255, 255);"><font face="宋体">18607201991</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">2、采购代理机构信息</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">名称：中和金磊工程咨询集团有限公司</font> </span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">地址：宜昌市西陵区西湖路</font><font face="宋体">18号</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">联系方式：</font><font face="宋体">15672505457</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">3、项目联系方式</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">项目联系人：李兰</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="justify" class="16" style="background: rgb(255, 255, 255); text-align: justify; line-height: 20pt; text-indent: 28.1pt; -ms-text-autospace: ideograph-numeric; -ms-text-justify: inter-ideograph; mso-pagination: none; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">电话：</font><font face="宋体">15672505457</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="right" class="16" style="text-align: right; line-height: 20pt; margin-bottom: 5pt; -ms-text-autospace: ideograph-numeric; mso-pagination: none; mso-line-height-rule: exactly; mso-margin-bottom-alt: auto;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;;"><font face="宋体">中和金磊工程咨询集团有限公司</font></span><span style="font-family: 宋体; font-size: 12pt; mso-spacerun: &quot;yes&quot;;"><o:p></o:p></span></p>
+      <p align="right" class="MsoNormal" style="text-align: right; line-height: 20pt; -ms-text-autospace: ideograph-numeric; mso-pagination: widow-orphan; mso-line-height-rule: exactly;"><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-font-kerning: 1.0000pt;"><font face="宋体">2025年</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-font-kerning: 1.0000pt;"><font face="宋体">7</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-font-kerning: 1.0000pt;"><font face="宋体">月</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-font-kerning: 1.0000pt;"><font face="宋体">9</font></span><span style="font-family: 宋体; font-size: 14pt; mso-spacerun: &quot;yes&quot;; mso-font-kerning: 1.0000pt;"><font face="宋体">日</font></span><span style="background: rgb(0, 255, 255); font-family: 宋体; font-size: 10.5pt; mso-spacerun: &quot;yes&quot;; mso-highlight: rgb(0, 255, 255); mso-font-kerning: 1.0000pt;"><o:p></o:p></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 0px currentColor; border-image: none; width: 8px; height: 1px;"></td>
+      <td style="border: 0px currentColor; border-image: none; width: 740px; height: 1px;"></td>
+      <td style="border: 0px currentColor; border-image: none; width: 8px; height: 1px;"></td>
+    </tr>
+  </tbody>
+</table>
+                        </div>
+                        <br>
+                        <br>
+                        <br>
+                        <div>
+                            <iframe id="srcBGXX" frameborder="0" scrolling="no" width="100%" onload="setIframeHeight(this)" height="50" src="../BGDYList.aspx?InfoID=e70eab7c-2c13-40cb-b0a6-1f583a34af61"></iframe>
+                        </div>
+                    </div>
+                     
+        </div>
+    </div>
+    <!-- footer -->
+    <!-- footer -->
+<div class="ewb-footer">
+    <!-- firendlink -->
+    <div class="ewb-firendlink">
+        <div class="container">
+            <div class="ewb-firendlink-con clearfix">
+                <div class="ewb-fifth l">
+                    <div class="ewb-friendlinks">
+                        <select class="ewb-firendlink-sel" onchange="OpenSelect(this)">
+                            <option value="1">--国内交易中心--</option>
+                            
+                                    
+                                    <option value="http://ggzyweb.jiangxi.gov.cn/">江西省公共资源交易网</option>
+                                    
+                                    <option value="http://www.gzggzy.cn/cms/index.html?siteId=1">广州公共资源交易网</option>
+                                    
+                                    <option value="http://www.spprec.com/">四川省公共资源交易信息网</option>
+                                    
+                                    
+                        </select>
+                    </div>
+                </div>
+                <div class="ewb-fifth l">
+                    <div class="ewb-friendlinks">
+                        <select class="ewb-firendlink-sel" onchange="OpenSelect(this)">
+                            <option value="1">--省内交易中心--</option>
+                            
+                                    
+                                    <option value="http://www.hbbidcloud.com/qianjiang/">潜江市公共资源交易中心</option>
+                                    
+                                    <option value="http://www.hbbidcloud.com/shennongjia/">神农架林区公共资源交易信息网</option>
+                                    
+                                    <option value="http://www.eszggzy.cn/">恩施州公共资源交易中心</option>
+                                    
+                                    <option value="http://ztb.tianmen.gov.cn/">天门公共资源交易网</option>
+                                    
+                                    <option value="http://www.xtggzy.com/">仙桃市公共资源交易信息网</option>
+                                    
+                                    <option value="http://www.hbbidcloud.cn/suizhou/">随州市公共资源交易网</option>
+                                    
+                                    <option value="http://xnztb.xianning.gov.cn/">咸宁公共资源电子交易平台</option>
+                                    
+                                    <option value="http://zyjy.jingmen.gov.cn/">荆门公共资源交易网</option>
+                                    
+                                    <option value="http://xgxz.xiaogan.gov.cn/ggzyjy/index.jhtml">孝感市公共资源交易信息网</option>
+                                    
+                                    <option value="http://ggzyjy.shiyan.gov.cn/">十堰公共资源交易信息网</option>
+                                    
+                                    <option value="http://www.ezggzy.cn/">鄂州公共资源交易网</option>
+                                    
+                                    <option value="http://www.hbbidcloud.com/huanggang/">黄冈公共资源交易信息网</option>
+                                    
+                                    <option value="http://www.jzggzy.com/">荆州市公共资源交易信息网</option>
+                                    
+                                    <option value="http://jyzx.xiangyang.gov.cn/">襄阳市公共资源交易网</option>
+                                    
+                                    <option value="http://www.hsztbzx.com/">黄石公共资源交易信息网</option>
+                                    
+                                    <option value="https://www.whzbtb.com/V2PRTS/">武汉公共资源交易信息网</option>
+                                    
+                                    <option value="http://jycg.hubei.gov.cn/">湖北省公共资源交易中心</option>
+                                    
+                                    
+                        </select>
+                    </div>
+                </div>
+                <div class="ewb-fifth l">
+                    <div class="ewb-friendlinks">
+                        <select class="ewb-firendlink-sel" onchange="OpenSelect(this)">
+                            <option value="1">--市内交易中心--</option>
+                                    <option value="http://ggzyjy.yidu.gov.cn">宜都市</option>
+                                    <option value="http://ggzyjy.dangyang.gov.cn">当阳市</option>
+                                    <option value="http://ggzyjy.zgzhijiang.gov.cn">枝江市</option>
+                                    <option value="http://ggzyjy.yuanan.gov.cn">远安县</option>
+                                    <option value="http://ggzyjy.xingshan.gov.cn">兴山县</option>
+                                    <option value="http://ggzyjy.hbzg.gov.cn">秭归县</option>
+                                    <option value="http://ggzyjy.changyang.gov.cn">长阳土家族自治县</option>
+                                    <option value="http://ggzyjy.hbwf.gov.cn">五峰土家族自治县</option>
+                                    <option value="http://ggzyjy.10.gov.cn">夷陵区</option>
+                                    <option value="http://ggzyjy.ycxl.gov.cn">西陵区</option>
+                                    <option value="http://ggzyjy.ycwjg.gov.cn">伍家岗区</option>
+                                    <option value="http://ggzyjy.dianjun.gov.cn">点军区</option>
+                                    <option value="http://ggzyjy.xiaoting.gov.cn">猇亭区</option>                        </select>
+                    </div>
+                </div>
+                <div class="ewb-fifth l">
+                    <div class="ewb-friendlinks">
+                        <select class="ewb-firendlink-sel" onchange="OpenSelect(this)">
+                            <option value="1">--行业协会网站--</option>
+                            
+                                    
+                                    <option value="http://www.ctba.org.cn/">中国招标投标协会</option>
+                                    
+                                    
+                        </select>
+                    </div>
+                </div>
+                <div class="ewb-fifth l">
+                    <div class="ewb-friendlinks">
+                        <select class="ewb-firendlink-sel" onchange="OpenSelect(this)">
+                            <option value="1">--综合类网类--</option>
+                            
+                                    
+                                    <option value="http://yichang.hbcredit.gov.cn/">信用宜昌</option>
+                                    
+                                    <option value="http://www.hbcredit.gov.cn/">信用湖北</option>
+                                    
+                                    <option value="http://www.xinhuanet.com/">新华社</option>
+                                    
+                                    <option value="http://www.people.com.cn/">人民日报</option>
+                                    
+                                    <option value="http://www.yichang.gov.cn/">中国·宜昌</option>
+                                    
+                                    <option value="http://zwfw.yichang.gov.cn/">宜昌市数据局</option>
+                                    
+                                    
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container ewb-footer-con clearfix">
+        <div class="ewb-footer-info">
+            <a href="/TPFront/Template/Default/../../showinfo/showinfo_webmap.aspx" class="ewb-footer-link">站点地图</a><span class="ewb-footer-space">|</span><a href="javascript:void(0)" onclick="SetHome(this,window.location)" class="ewb-footer-link">设为首页</a><span class="ewb-footer-space">|</span><a href="javascript:void(0)" onclick="shoucang(document.title,window.location)" class="ewb-footer-link">加入收藏</a><span class="ewb-footer-space">|</span><a href="/TPFront/Template/Default/../../lxwm" class="ewb-footer-link">联系我们</a><br>
+            主办单位：宜昌市公共资源交易中心<span class="ewb-footer-space2"></span>技术支持：国泰新点软件股份有限公司&nbsp;客服电话 :0512-58188089<br>
+            <a href="https://beian.miit.gov.cn/" target="_blank" class="ewb-footer-a">备案号：鄂ICP备05010662号-1</a> <a href="#" class="ewb-footer-a">鄂公网安备 42050202000342号</a> 网站标识码:4205000066
+        </div>
+        <div class="ewb-footer-img hidden-xs hidden-sm r">
+					<div class="small-logo">
+						<img src="/TPFront/Template/Default/images/foot_img12.png" width="80" height="80">
+					</div>
+					<div class="large-logo hidden">
+						<img src="/TPFront/Template/Default/images/foot_img12.png" width="166" height="166">
+					</div>
+            <a href="http://bszs.conac.cn/sitename?method=show&amp;id=5146318C7A5F0338E053022819ACB8B9" class="ewb-footer-img-a1 l"><img src="/TPFront/Template/Default/images/footer_img2.png" alt=""></a>
+            <a href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=4205000066" class="ewb-footer-img-a2 l"><img src="/TPFront/Template/Default/images/footer_img1.png" alt=""></a>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    // 设置为主页
+    function SetHome(obj, vrl) {
+        try {
+            obj.style.behavior = 'url(#default#homepage)'; obj.setHomePage(vrl);
+        }
+        catch (e) {
+            if (window.netscape) {
+                try {
+                    netscape.security.PrivilegeManager.enablePrivilege("UniversalXPConnect");
+                }
+                catch (e) {
+                    alert("此操作被浏览器拒绝！\n请在浏览器地址栏输入“about:config”并回车\n然后将 [signed.applets.codebase_principal_support]的值设置为'true',双击即可。");
+                }
+                var prefs = Components.classes['@mozilla.org/preferences-service;1'].getService(Components.interfaces.nsIPrefBranch);
+                prefs.setCharPref('browser.startup.homepage', vrl);
+            } else {
+                alert("您的浏览器不支持，请按照下面步骤操作：1.打开浏览器设置。2.点击设置网页。3.输入：" + vrl + "点击确定。");
+            }
+        }
+    }
+    // 加入收藏 兼容360和IE6
+    function shoucang(sTitle, sURL) {
+        try {
+            window.external.addFavorite(sURL, sTitle);
+        }
+        catch (e) {
+            try {
+                window.sidebar.addPanel(sTitle, sURL, "");
+            }
+            catch (e) {
+                alert("加入收藏失败，请使用Ctrl+D进行添加");
+            }
+        }
+    }
+    $(document).ready(function () {
+
+        $(".small-logo").on('mouseover', function () {
+            $(".large-logo").removeClass("hidden");
+        });
+
+        $(".large-logo").on('mouseout', function () {
+            $(".large-logo").addClass("hidden");
+        });
+
+    });
+</script>
+<script>
+    function OpenSelect(item) {
+        var optionStr = item.options[item.selectedIndex].value;
+        item.selectedIndex = 0;
+        if (optionStr != "") {
+            window.open(optionStr, '_blank')
+        }
+    }
+</script> 
+    <!-- 页面脚本 -->
+    <script src="/TPFront/Template/Default/js/lib/placeholder.min.js"></script>
+    <script src="/TPFront/Template/Default/js/lib/chosen/chosen.jquery.js"></script>
+    <script src="/TPFront/Template/Default/js/common.js"></script>
+    <script src="/TPFront/Template/Default/js/article.js"></script>
+    <div id="divSignature" style="display: block; position: absolute; left: 1065.75px; top: 2215.4px;">
+        <img id="imgSignature" alt="" width="150" height="150" src="..\AttachStorage\SignaturePics\e70eab7c-2c13-40cb-b0a6-1f583a34af61\Signature.gif">
+    </div>
+    <script>
+        function changeFont(size) {
+            if (size == 'small') {
+                document.getElementById('mainContent').style.fontSize = '14px';
+            }
+            else if (size == 'normal') {
+                document.getElementById('mainContent').style.fontSize = '16px';
+            } else {
+                document.getElementById('mainContent').style.fontSize = '18px';
+            }
+        }
+    </script>
+    <script type="text/javascript">
+        //获取url参数
+        function GetQueryString(name) {
+            var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)");
+            var r = window.location.search.substr(1).toLowerCase().match(reg);
+            if (r != null) return unescape(r[2]); return null;
+        }
+
+        $.ajax({
+            type: "post",        //使用post方法访问后台
+            dataType: "text",         //返回text格式的数据
+            url: "../Ashx/GetSignature.ashx?infoid=" + GetQueryString("infoid"),    //要访问的后台地址，这里是servlet的地址
+            success: function (data) {//data为返回的数据，在这里做数据绑定
+                if (data != "") {
+                    try {
+                        var ret = data.split("★");
+                        $("#imgSignature").attr("src", ret[0]);
+                        var X = ($('#mainContent').offset().left) * 1.5;
+                        var Y = $('#mainContent').offset().top * 1.2;
+                        if (Y > 200)
+                            Y -= 200;
+                        $("#divSignature").css({ position: "absolute", "left": (X + parseInt(ret[1])) + "px", "top": (Y + parseInt(ret[2])) + "px", display: "block" });
+                    }
+                    catch (e) { }
+                }
+            },
+            error: function (e) {
+                alert(e.statusText);
+            }
+        });
+
+        $("#srcBGXX").attr("src", "../BGDYList.aspx?InfoID=" + GetQueryString("infoid"));
+    </script>
+
+
+
+</body></html>

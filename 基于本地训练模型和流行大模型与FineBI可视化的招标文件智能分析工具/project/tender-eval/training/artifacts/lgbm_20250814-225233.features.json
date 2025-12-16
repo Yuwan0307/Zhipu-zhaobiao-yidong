@@ -1,0 +1,15 @@
+{
+  "columns": [
+    "budget_log",
+    "has_budget",
+    "lead_time",
+    "name_len",
+    "desc_len",
+    "method_",
+    "method_nan",
+    "region_province_",
+    "region_province_nan",
+    "category_",
+    "category_nan"
+  ]
+}

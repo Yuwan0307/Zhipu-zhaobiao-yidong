@@ -1,0 +1,29 @@
+{
+  "columns": [
+    "budget_log",
+    "has_budget",
+    "lead_time",
+    "name_len",
+    "desc_len",
+    "method_公开招标",
+    "method_单一来源",
+    "method_竞争性磋商",
+    "method_竞争性谈判",
+    "method_询价采购",
+    "method_nan",
+    "region_province_安徽",
+    "region_province_江西",
+    "region_province_河南",
+    "region_province_湖北",
+    "region_province_湖南",
+    "region_province_nan",
+    "category_云资源",
+    "category_信息化",
+    "category_平台运维",
+    "category_教育设备",
+    "category_机房建设",
+    "category_水利信息化",
+    "category_网络安全",
+    "category_nan"
+  ]
+}

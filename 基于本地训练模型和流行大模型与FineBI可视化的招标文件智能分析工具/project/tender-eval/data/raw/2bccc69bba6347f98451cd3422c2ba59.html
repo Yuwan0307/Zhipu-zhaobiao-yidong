@@ -1,0 +1,1467 @@
+<html><head>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE10">
+<title>中国招标投标公共服务平台</title>
+<meta name="keywords" content="中国招标投标公共服务平台,招标投标公共服务平台,招投标公共服务平台,电子招标,电子招投标,中国招标,中国投标,公共服务平台,公共平台,招标公告,评标公示,中标公告,招投标法规,行政监督,平台互联。">
+<meta name="description" content="中国招标投标公共服务平台为招标投标交易平台和当事人提供市场公共信息服务，实现市场信息汇集、共享、动态、公开，为调控和监督市场秩序和配合社会进行社会监督提供数据支持。"> 	
+<link rel="SHORTCUT ICON" href="https://bulletin.cebpubservice.com//resource/ceb/images/bidder.ico">
+<link type="text/css" rel="stylesheet" href="https://bulletin.cebpubservice.com//resource/ceb/css/style.css?ver=1">
+<link type="text/css" rel="stylesheet" href="https://bulletin.cebpubservice.com//resource/ad/css/pic_tab2.css">
+<link type="text/css" rel="stylesheet" href="https://bulletin.cebpubservice.com//QRcode.css">
+<script src="https://hm.baidu.com/hm.js?da6ebc493961b944c4bf10a22517a198"></script><script src="//g.alicdn.com/frontend-lib/frontend-lib/2.3.74/interfaceacting.js"></script><script src="//g.alicdn.com/frontend-lib/frontend-lib/2.3.74/antidom.js"></script><script src="//o.alicdn.com/frontend-lib/common-lib/jquery.min.js"></script><script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/jquery-2.0.0.min.js" charset="utf-8"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/DatePicker/WdatePicker.js" charset="utf-8"></script><link href="https://bulletin.cebpubservice.com//resource/ceb/DatePicker/skin/WdatePicker.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/DatePicker/calendar.js" charset="utf-8"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/jq_scroll.js" charset="utf-8"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/flexpaper_flash.js"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/layer/layer.js"></script><link rel="stylesheet" href="https://bulletin.cebpubservice.com//resource/ceb/layer/theme/default/layer.css?v=3.1.0" id="layuicss-layer">
+<script type="text/javascript" src="https://dup.baidustatic.com/js/ds.js"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ad/js/pic_tab.js"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/tripledes.js"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/mode-ecb.js"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/pdfjs-dist/build/pdf.js"></script>
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/qrcode.js" charset="utf-8"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+		$("#scrollDiv").Scroll({line:1,speed:500,timer:2000,up:"but_up",down:"but_down"});
+	});
+</script>
+<script>
+	var _hmt = _hmt || [];
+	(function() {
+		var hm = document.createElement("script");
+		hm.src = "https://hm.baidu.com/hm.js?da6ebc493961b944c4bf10a22517a198";
+		var s = document.getElementsByTagName("script")[0]; 
+		s.parentNode.insertBefore(hm, s);
+	})();
+</script>
+<script>	
+	Date.prototype.Format = function(fmt)
+	{
+		//author: meizz
+		var o =
+			{
+				"M+" : this.getMonth() + 1, //月份
+				"d+" : this.getDate(), //日
+				"H+" : this.getHours(), //小时
+				"m+" : this.getMinutes(), //分
+				"s+" : this.getSeconds(), //秒
+				"q+" : Math.floor((this.getMonth() + 3) / 3), //季度
+				"S" : this.getMilliseconds() //毫秒
+			};
+		if (/(y+)/.test(fmt))
+			fmt = fmt.replace(RegExp.$1, (this.getFullYear() + "").substr(4 - RegExp.$1.length));
+		for (var k in o)
+			if (new RegExp("(" + k + ")").test(fmt))
+				fmt = fmt.replace(RegExp.$1, (RegExp.$1.length == 1) ? (o[k]) : (("00" + o[k]).substr(("" + o[k]).length)));
+		return fmt;
+	}
+
+	Date.prototype.addDays = function(d)
+	{
+		this.setDate(this.getDate() + d);
+	};
+
+	Date.prototype.minusDays = function(d)
+	{
+		if(d==3||d==7){
+			this.setDate(this.getDate() - d+1);
+		}else{
+			this.setDate(this.getDate() - d);
+		}
+	};	
+
+	Date.prototype.addWeeks = function(w)
+	{
+		this.addDays(w * 7);
+	};
+
+	Date.prototype.addMonths= function(m)
+	{
+		var d = this.getDate();
+		this.setMonth(this.getMonth() + m);
+		if (this.getDate() < d)
+			this.setDate(0);
+	};
+
+	Date.prototype.minusMonths= function(m)
+	{
+		var d = this.getDate();
+		this.setMonth(this.getMonth() - m);
+		if (this.getDate() < d)
+			this.setDate(0);
+	};
+
+	Date.prototype.addYears = function(y)
+	{
+		var m = this.getMonth();
+		this.setFullYear(this.getFullYear() + y);
+		if (m < this.getMonth())
+		{
+			this.setDate(0);
+		}
+	};
+	const link = document.createElement('link');  
+	link.rel = 'preload';  
+	link.as = 'font';  
+	link.href = 'https://bulletin.cebpubservice.com//resource/ceb/css/font/AlibabaPuHuiTi-3-55-Regular.woff2';  
+	document.head.appendChild(link);
+	var style = document.createElement('style');  
+	style.innerHTML = `@font-face { font-family: 'Noto Sans TC, sans-serif;'}`;  
+	document.head.appendChild(style);
+</script><link rel="preload" as="font" href="https://bulletin.cebpubservice.com//resource/ceb/css/font/AlibabaPuHuiTi-3-55-Regular.woff2"><style>@font-face { font-family: 'Noto Sans TC, sans-serif;'}</style> 
+<script type="text/javascript" src="https://bulletin.cebpubservice.com//resource/ceb/js/detail_Encryption.js" charset="utf-8"></script><style>.coco-msg-stage *{box-sizing:border-box}.coco-msg-stage{position:fixed;top:20px;left:50%;width:auto;transform:translate(-50%,0);z-index:3000;padding-top:constant(safe-area-inset-top);padding-top:env(safe-area-inset-top)}.coco-msg-wrapper{position:relative;left:50%;transform:translate(-50%,0);transition:height .35s ease-out,padding .35s ease-out;padding:8px 0}.coco-msg{padding:10px 16px;border-radius:7px;position:relative;left:50%;transform:translate(-50%,0);display:inline-flex;align-items:center;box-shadow:0 4px 16px rgba(15,15,15,.15);color:rgba(44,44,44,.9);background-color:rgba(255,255,255,1);}.dark .coco-msg{color:rgba(255,255,255,.9);background-color:rgba(36,36,36,.95);box-shadow:0 0 1px 0 rgba(55,55,55,.3)}.coco-msg-icon{position:relative;width:16px;height:16px;border-radius:100px;display:flex;justify-content:center;align-items:center}.coco-msg-icon svg{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:12px;height:12px}.coco-msg-wait{width:20px;height:20px;position:relative;display:inline-flex;justify-content:center;align-items:center;margin-left:10px}.coco-msg-wait:active svg{transform:scale(.7)}.coco-msg-wait svg{transition:.12s ease-out;fill:currentColor}.coco-msg-close{width:14px;height:14px}.coco-msg-content{margin-left:10px;text-align:left;font-size:14px;font-weight:400;word-break:keep-all;line-height:1.57143;display:inline-block}.coco-msg.info .coco-msg-icon{background-color:#3491fa}.coco-msg.success .coco-msg-icon{background-color:#00b42a}.coco-msg.warning .coco-msg-icon{background-color:#f7ba1e}.coco-msg.error .coco-msg-icon{background-color:#f53f3f}.dark .coco-msg.info .coco-msg-icon{background-color:#1d4dd2}.dark .coco-msg.success .coco-msg-icon{background-color:#129a37}.dark .coco-msg.warning .coco-msg-icon{background-color:#cc961f}.dark .coco-msg.error .coco-msg-icon{background-color:#cb2e34}.dark .coco-msg .coco-msg-icon path{fill:rgba(36,36,36,.95)}.coco-msg_loading{flex-shrink:0;width:20px;height:20px;position:relative}.coco-msg-circular{-webkit-animation:coco-msg-rotate 2s linear infinite both;animation:coco-msg-rotate 2s linear infinite both;transform-origin:center center;height:20px!important;width:20px!important;color:#3491fa;margin-top:-1px}.dark .coco-msg-circular{color:#1d4dd2}.coco-msg-path{stroke-dasharray:1,200;stroke-dashoffset:0;stroke:currentColor;-webkit-animation:coco-msg-dash 1.5s ease-in-out infinite;animation:coco-msg-dash 1.5s ease-in-out infinite;stroke-linecap:round}@-webkit-keyframes coco-msg-rotate{100%{transform:translate(-50%,-50%) rotate(360deg)}}@keyframes coco-msg-rotate{100%{transform:translate(-50%,-50%) rotate(360deg)}}@-webkit-keyframes coco-msg-dash{0%{stroke-dasharray:1,200;stroke-dashoffset:0}50%{stroke-dasharray:89,200;stroke-dashoffset:-35px}100%{stroke-dasharray:89,200;stroke-dashoffset:-124px}}@keyframes coco-msg-dash{0%{stroke-dasharray:1,200;stroke-dashoffset:0}50%{stroke-dasharray:89,200;stroke-dashoffset:-35px}100%{stroke-dasharray:89,200;stroke-dashoffset:-124px}}.coco-msg-pointer{cursor:pointer}.coco-msg-wait-hidden{display:none}.coco-msg-fade-in{-webkit-animation:coco-msg-fade .22s ease-out both;animation:coco-msg-fade .22s ease-out both}.coco-msg-fade-out{animation:coco-msg-fade .22s linear reverse both}@-webkit-keyframes coco-msg-fade{0%{opacity:0;transform:translate(-50%,-80%)}to{opacity:1;transform:translate(-50%,0)}}@keyframes coco-msg-fade{0%{opacity:0;transform:translate(-50%,-80%)}to{opacity:1;transform:translate(-50%,0)}}</style><style type="text/css">.block {
+  position: absolute;
+  left: 0;
+  top: 0;
+  cursor: pointer;
+  cursor: grab;
+}
+
+.block:active {
+  cursor: grabbing;
+}
+
+.sliderContainer {
+  position: relative;
+  text-align: center;
+  width: 310px;
+  height: 40px;
+  line-height: 40px;
+  margin-top: 15px;
+  background: #f7f9fa;
+  color: #45494c;
+  border: 1px solid #e4e7eb;
+}
+
+.sliderContainer_active .slider {
+  height: 38px;
+  top: -1px;
+  border: 1px solid #1991FA;
+}
+
+.sliderContainer_active .sliderMask {
+  height: 38px;
+  border-width: 1px;
+}
+
+.sliderContainer_success .slider {
+  height: 38px;
+  top: -1px;
+  border: 1px solid #52CCBA;
+  background-color: #52CCBA !important;
+}
+
+.sliderContainer_success .sliderMask {
+  height: 38px;
+  border: 1px solid #52CCBA;
+  background-color: #D2F4EF;
+}
+
+.sliderContainer_success .sliderIcon {
+  background-position: 0 0 !important;
+}
+
+.sliderContainer_fail .slider {
+  height: 38px;
+  top: -1px;
+  border: 1px solid #f57a7a;
+  background-color: #f57a7a !important;
+}
+
+.sliderContainer_fail .sliderMask {
+  height: 38px;
+  border: 1px solid #f57a7a;
+  background-color: #fce1e1;
+}
+
+.sliderContainer_fail .sliderIcon {
+  top: 14px;
+  background-position: 0 -82px !important;
+}
+.sliderContainer_active .sliderText, .sliderContainer_success .sliderText, .sliderContainer_fail .sliderText {
+  display: none;
+}
+
+.sliderMask {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 40px;
+  border: 0 solid #1991FA;
+  background: #D1E9FE;
+}
+
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+  transition: background .2s linear;
+  cursor: pointer;
+  cursor: grab;
+}
+
+.slider:active {
+  cursor: grabbing;
+}
+
+.slider:hover {
+  background: #1991FA;
+}
+
+.slider:hover .sliderIcon {
+  background-position: 0 -13px;
+}
+
+.sliderIcon {
+  position: absolute;
+  top: 15px;
+  left: 13px;
+  width: 14px;
+  height: 12px;
+  background: url(http://cstaticdun.126.net//2.6.3/images/icon_light.f13cff3.png) 0 -26px;
+  background-size: 34px 471px;
+}
+
+.refreshIcon {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+  background: url(http://cstaticdun.126.net//2.6.3/images/icon_light.f13cff3.png) 0 -437px;
+  background-size: 34px 471px;
+}
+</style></head>
+
+<body style="">
+  <!--top begin-->
+  <div class="top">
+	<div class="contents clear">
+		<div class="topl fl">
+		</div>
+		<div class="topr fr">
+			<p><a href="http://www.cebpubservice.com/" target="_blank" rel="noopener noreferrer">首页</a><span>&nbsp;|&nbsp;</span>
+				   <a href="http://www.cebpubservice.com/low/us/index.shtml">联系我们</a>
+			</p>
+		</div>
+	</div>
+</div>
+ 
+    <!--top end-->
+    <!--banner begin-->
+    <div class="banner">
+	 <img src="https://bulletin.cebpubservice.com//resource/ceb/images/banner.png" border="0" usemap="#Map">
+	 <map name="Map">
+		<area shape="rect" coords="598,172,988,199" href="http://www.cebpubservice.com/ctpsp_policylaw/jsp/zz/policies_info.jsp?documentId=d781730fb00947299d1202204d7bdc60" target="_blank" rel="noopener noreferrer">
+		<area shape="rect" coords="1031,169,1243,195" href="http://bulletin.cebpubservice.com/tools/bulletin-info.rar" target="_blank" rel="noopener noreferrer">
+	 </map>
+</div>
+<div class="banner_btn_pos" style="display:none">
+	<div class="banner_btn">
+		<a href="https://bulletin.cebpubservice.com/service/ " target="_blank" rel="noopener noreferrer"><img src="https://bulletin.cebpubservice.com//resource/ceb/images/login_btn.jpg"></a>
+		<a href="https://bulletin.cebpubservice.com/service/userRegister.do?goAdd" target="_blank" rel="noopener noreferrer"><img src="https://bulletin.cebpubservice.com//resource/ceb/images/registered_btn.jpg"></a>
+	</div>
+</div>
+
+ 
+      <!--banner end-->
+      <!--nav begin-->
+      <div class="nav">
+	<div class="contents">
+		<ul class="clear">
+			<li><a href="https://bulletin.cebpubservice.com/" class="on">专栏首页</a></li>
+			<!--<li><a href="https://bulletin.cebpubservice.com/guide.html">发布指南</a></li>-->				
+			<li><a href="https://bulletin.cebpubservice.com/tools.html">发布工具</a></li>
+			<li><a href="https://bulletin.cebpubservice.com/media.html">发布媒介</a></li>
+			<!--<li><a href="https://bulletin.cebpubservice.com/standard.html">数据规范</a></li>-->
+			<li><a href="https://bulletin.cebpubservice.com/consult.html">问题清单</a></li>
+			<li><a href="http://ctbpsp.com/">搜索引擎</a></li>
+		</ul>
+	</div>
+</div>
+ 
+        <!--nav end-->
+
+        <!--content begin-->
+        <div class="con contents">
+          <div class="local_tit">
+            <p>
+              <span>专栏首页</span>
+              &gt;
+                招标公告
+            </p>
+          </div>
+          <div class="mian_list">
+            <div class="mian_list_02">
+              <h3>迅达数字化转型项目竞争性磋商公告</h3>
+              <p>
+                <span class="Anti_counterfeiting" style="color: rgba(0,0,0,0.5);">发布日期：
+                    2025年07月07日</span>
+                <span>发布媒介：中国招标投标公共服务平台</span>
+                <span>来源渠道：发布工具</span>
+                <span><a href="#" class="link_01" target="_blank">原文链接地址
+                  </a></span>
+              </p>
+            </div>
+
+
+            <div class="mian_list_03" style="padding:16px 16px;position: relative;" index="8a9c96a697beb4640197e3258d7d317d" types="88">
+              <!--小程序 二维码-->
+              <div class="PublicAddress" style="border:1px solid #ccc;width: 400px;height: 315px;position: absolute;left:83%;top: 31%;margin:-150px 0 0 -250px;display:block;background:rgba(0,0,0,0.7);color:#fff;">
+                <div class="is-loading">
+                  <div class="curtain">
+                    <div class="loader">
+                    </div>
+                  </div>
+                </div>
+                <div id="loadingContent" style="position:absolute;width:100%;">
+                  <p style="width:100%;text-align: center;float: left;line-height: 30px;height: 30px;margin-bottom: 0;">
+                    <span class="time" style="position: absolute;right: 40px;">本广告将在（4s）后关闭   </span>
+                    <span style="position: absolute;right:0;top:0;display:none;" class="close" id="closeCode">
+                      <a href="javascript:;" style="color: #fff;font-weight: bold;font-size: 28px;margin-left: 0;">×</a>
+                    </span>
+                  </p>
+                  <p style="text-align: center;font-size: 21px;margin-top:15px;margin-bottom: 20px;padding:0 10px 0 10px;" id="Tips">微信扫码开通国家平台公告订阅推送服务</p>
+                  <div class="CodeImg" style="width:40%;height:160px;margin:0 auto;position: relative;padding: 10px;background: #fff;border: 2px solid #fff;border-radius: 5px;margin-bottom: 8px;">
+                    <!-- <span class="refresh" style="display:none"></span> -->
+                 	<img id="qrcodeImg" width="100%" src="https://mp.weixin.qq.com/cgi-bin/showqrcode?ticket=gQEC8TwAAAAAAAAAAS5odHRwOi8vd2VpeGluLnFxLmNvbS9xLzAyVTFRVE5jcHlhMFAxSTRVdDFFYzEAAgT88J1oAwQIBwAA">
+                  </div>
+                  <div class="bg" style="background-image:url('https://bulletin.cebpubservice.com//resource/ceb/images/CodeLogo.png');transform: scale(1.3);height:40px;background-size: 48% 80%;background-repeat: no-repeat;background-position: center;">
+                  </div>
+                </div>
+              </div>
+              <!--end -->
+              <div class="tit_bt1">
+				 <div class="check" id="check" style="display:none">上链查证</div>
+                <div class="contact" id="contact">联系招标人\招标代理机构</div>
+                <p><i>01</i>&nbsp;&nbsp;公告内容<img src="https://bulletin.cebpubservice.com//resource/ceb/images/line_01.png"></p>
+                <!--<p><i>01</i>&nbsp;&nbsp;公告内容<img src="https://bulletin.cebpubservice.com//resource/ceb/images/line_01.png" /></p>  江苏地区下载按钮隐藏 2020-10-22--->
+                <!--	
+					-->
+              </div>
+              <div class="pdf_wraper" style="width: 100%;height: 660px;">
+                <iframe src="https://bulletin.cebpubservice.com//resource/ceb/js/pdfjs-dist/web/viewer.html?file=" frameborder="0" width="100%" height="100%" id="iframe"></iframe>
+              </div>
+              <script type="text/javascript">
+                function getCookie(name) {
+                  var arr = document.cookie.match(new RegExp("(^| )" + name + "=([^;]*)(;|$)"));
+                  if (arr != null) return (arr[2]); return null;
+                }
+                //删cookie
+                function delCookie(name) {
+                  var exp = new Date();
+                  exp.setTime(exp.getTime() - 1);
+                  var cval = getCookie(name);
+                  if (cval != null) document.cookie = name + "=" + cval + ";expires=" + exp.toGMTString();
+                }
+                //开关 小程序二维码
+                var IsShow = true;
+                //var IsShow=false;
+                if (IsShow) {
+                 	var ids=(Math.random()*10000000).toString(16).substr(0,4)+'-'+(new Date()).getTime()+'-'+Math.random().toString().substr(2,5);
+					a=getCookie("PublicAddress");
+					var Id=$('.mian_list_03').attr("index")
+					var title=$(".mian_list_02 h3").html();
+					var string = title.replace(/[\~|\`|\!|\@|\#|\$|\%|\^|\&|\*|\(|\)|\_|\+|\=|\||\\|\[|\]|\{|\}|\;|\:|\"|\'|\,|\<|\.|\>|\/|\?]/g,"");
+					var str=string.substring(0,12)
+					c_start=document.cookie.indexOf("PublicAddress");
+                  $.ajax({
+								type:"get",
+								url:'https://bulletin.cebpubservice.com/oauthCenter/qrCode/'+ids,
+								 data:{
+									"bulletinId":Id,
+									"bulletinTitle":str
+								},
+								success:function(data){
+									$("#qrcodeImg").attr("src",data.qrUrl)
+									setTimeout(function(){
+										$('#closeCode').show()
+										$(".time").hide()
+									},5000)
+									var d=5
+									time=window.setInterval(function(){
+										d--
+										if(d==0){
+											window.clearInterval(time);
+											 var dom=document.getElementById("contact")
+											dom.onclick = function(){
+												contact()
+											}
+										}else{
+											$(".time").html('本广告将在（'+d+'s）后关闭   ')	
+										}
+									},1000)
+										t = setInterval(pollingImg, 1500);
+								},
+								 error:function(e){
+									var d=5
+									time=window.setInterval(function(){
+										d--
+										if(d==0){
+											window.clearInterval(time);   
+										}else{
+											$(".time").html('本广告将在（'+d+'s）后关闭   ')	
+										}
+									},1000)
+									setTimeout(function(){
+											$('#closeCode').show()
+											$(".time").hide()
+									},5000)
+									 return
+								 }
+							})
+							$(".PublicAddress").show()
+						}else{
+								$(".PublicAddress").hide()
+						}
+                //关闭
+                $('#closeCode a').click(function () {
+                  $('.PublicAddress').hide()
+                  window.clearInterval(t);
+                })
+                function contact() {
+                  var t = setInterval(pollingImg, 1500);
+                  $(".PublicAddress").show();
+                  $("#loadingContent").hide();
+                  $(".is-loading").show();
+                  $('.refresh').hide();
+                  $('.CodeImg img').css({
+                    'filter': 'blur(0px)'
+                  })
+                  setTimeout(function () {
+                    $("#loadingContent").show();
+                    $(".is-loading").hide();
+                    $("#Tips").html("微信扫描下方二维码，手机即刻获取联系方式")
+                  }, 1000);
+                  setTimeout(function () {
+                    window.clearInterval(t);
+                    closepolling();
+                  }, 60000)
+                }
+                //1分钟后关闭轮询
+                function closepolling() {
+                  window.clearInterval(t);
+                  // $("#Tips").html("二维码已失效，请刷新二维码");
+                  // $('.refresh').show();
+                  // $('.CodeImg img').css({
+                  // 	'filter': 'blur(2px)'
+                  // })
+                }
+                setTimeout(function () {
+                  window.clearInterval(t);
+                  closepolling()
+                }, 60000)
+                $('.refresh').click(function () {
+                  t = setInterval(pollingImg, 1500);
+                  $(".PublicAddress").show();
+                  $("#loadingContent").hide();
+                  $(".is-loading").show();
+                  $('.refresh').hide();
+                  $('.CodeImg img').css({
+                    'filter': 'blur(0px)'
+                  })
+                  setTimeout(function () {
+                    $("#loadingContent").show();
+                    $(".is-loading").hide();
+                    $("#Tips").html("微信扫码，手机也能看公告")
+                  }, 1000);
+                  setTimeout(function () {
+                    window.clearInterval(t);
+                    closepolling()
+                  }, 60000)
+                })
+                function pollingImg() {
+						$.ajax({
+							type: "get",
+							cache: false,
+							url: 'https://bulletin.cebpubservice.com/oauthCenter/qrScanStatus/' + ids,
+							success: function (data) {
+								console.log(data)
+								if (data.scanStatus == "1") {
+									$(".PublicAddress").hide()
+									var name = 'PublicAddress';
+									var value = '已登录'
+									var exp = new Date();
+									exp.setTime(exp.getTime() + 1 * 24 * 3600 * 1000);//过期时间1天
+									document.cookie = name + "=" + escape(value) + ";expires=" + exp.toGMTString() + ";path=/";
+									window.clearInterval(t);
+								}
+							},
+							error: function (e) {
+								return
+							}
+						})
+					}
+              </script>
+            </div>
+            <div class="mian_list_04">
+              <div class="tit_bt1">
+                <p><i>02</i>&nbsp;&nbsp;监督部门<img src="https://bulletin.cebpubservice.com//resource/ceb/images/line_01.png"></p>
+                <p class="mian_list_04_text"><span>
+                    宜昌恒泰大数据产业发展有限公司纪检监察部
+                  </span></p>
+              </div>
+			  <div class="tit_bt1" id="annex" style="display:none">
+                <p><i>03</i>&nbsp;&nbsp;附件链接<img src="https://bulletin.cebpubservice.com//resource/ceb/images/line_01.png"></p>
+                <p class="mian_list_04_text"><span>
+					<span id="annex_id" style="margin: 0;color: #1b75cc;cursor: pointer">相关附件下载</span>
+                  </span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--content end-->
+
+        <!--footer begin-->
+          <iframe src="https://bulletin.cebpubservice.com/footer.html" style="width:100%;overflow:hidden;height:330px;" frameborder="no" scrolling="no"></iframe>
+          <!--footer end-->
+
+          <!--<div style="width:110px;position: fixed; font-size: 12px;top: 100px;right:0px;right: 40px;display: block;z-index: 1000;" class="ad_R_one">
+	<img class="close_R_one" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874929',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script>
+</div>-->
+<!-- 右侧悬浮广告一END -->
+<div style="width: 110px; position: fixed; font-size: 12px; top: 220px; right: 334.5px; display: block; z-index: 1000;" class="ad_R_two">
+	<img class="close_R_two" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<!-- 广告位：T2-公告公示详情-右侧广告位2 -->
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874930',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script><div id="_378u7pwk7p9"><iframe id="iframe5874930_0" name="iframe5874930_0" onload="___baidu_union_callback(3, '5874930_0', this);" src="about:blank" width="110" height="110" align="center,center" vspace="0" hspace="0" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" style="border:0;vertical-align:bottom;margin:0;width:110px;height:110px" allowtransparency="true"></iframe></div><script charset="utf-8" src="https://pos.baidu.com/mchm?di=5874930&amp;uuid=645d240be2467660&amp;dri=0&amp;dis=0&amp;dai=0&amp;ps=220x1739&amp;enu=encoding&amp;exps=110011&amp;ant=0&amp;psi=ca501ec398885229&amp;dcb=___adblockplus_&amp;dtm=SSP_JSONP&amp;dvi=0.0&amp;dci=-1&amp;dpt=none&amp;tpr=1755181307842&amp;ti=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0&amp;ari=2&amp;ver=0620&amp;kws=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D&amp;dps=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%E4%B8%BA%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E5%92%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8F%90%E4%BE%9B%E5%B8%82%E5%9C%BA%E5%85%AC%E5%85%B1%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%EF%BC%8C%E5%AE%9E%E7%8E%B0%E5%B8%82%E5%9C%BA%E4%BF%A1%E6%81%AF%E6%B1%87%E9%9B%86%E3%80%81%E5%85%B1%E4%BA%AB%E3%80%81%E5%8A%A8%E6%80%81%E3%80%81%E5%85%AC%E5%BC%80%EF%BC%8C%E4%B8%BA%E8%B0%83%E6%8E%A7%E5%92%8C%E7%9B%91%E7%9D%A3&amp;dbv=2&amp;drs=1&amp;pcs=1889x985&amp;pss=1889x1681&amp;cfv=0&amp;cpl=5&amp;chi=3&amp;cce=true&amp;cec=UTF-8&amp;tlm=1751868620&amp;prot=2&amp;rw=985&amp;ltu=https%3A%2F%2Fbulletin.cebpubservice.com%2FbiddingBulletin%2F2025-07-07%2F16727798.html%3Ftime__2652%3Deqmx9Dc7DQitDtD8%252BD%252FFnxBKe8lKG%253D%253DOaq4D&amp;ecd=1&amp;dft=0&amp;uc=800x600&amp;pis=-1x-1&amp;sr=800x600&amp;tcn=1755181308"></script>
+</div>
+<!-- 右侧悬浮广告二END -->
+<div style="width: 110px; position: fixed; font-size: 12px; top: 340px; right: 334.5px; display: block; z-index: 1000;" class="ad_R_three">
+	<img class="close_R_three" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<!-- 广告位：T3-公告公示详情-右侧广告位3 -->
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874932',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script><div id="_mvl9kv9msj"><iframe id="iframe5874932_0" name="iframe5874932_0" onload="___baidu_union_callback(3, '5874932_0', this);" src="about:blank" width="110" height="110" align="center,center" vspace="0" hspace="0" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" style="border:0;vertical-align:bottom;margin:0;width:110px;height:110px" allowtransparency="true"></iframe></div><script charset="utf-8" src="https://pos.baidu.com/mchm?di=5874932&amp;uuid=bf033d5ae9541ab3&amp;dri=0&amp;dis=0&amp;dai=0&amp;ps=340x1739&amp;enu=encoding&amp;exps=110011&amp;ant=0&amp;psi=ca501ec398885229&amp;dcb=___adblockplus_&amp;dtm=SSP_JSONP&amp;dvi=0.0&amp;dci=-1&amp;dpt=none&amp;tpr=1755181307842&amp;ti=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0&amp;ari=2&amp;ver=0620&amp;vc=(function()%20%7B%0A%09%09%09var%20s%20%3D%20%22_%22%20%2B&amp;kws=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D&amp;dps=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%E4%B8%BA%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E5%92%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8F%90%E4%BE%9B%E5%B8%82%E5%9C%BA%E5%85%AC%E5%85%B1%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%EF%BC%8C%E5%AE%9E%E7%8E%B0%E5%B8%82%E5%9C%BA%E4%BF%A1%E6%81%AF%E6%B1%87%E9%9B%86%E3%80%81%E5%85%B1%E4%BA%AB%E3%80%81%E5%8A%A8%E6%80%81%E3%80%81%E5%85%AC%E5%BC%80%EF%BC%8C%E4%B8%BA%E8%B0%83%E6%8E%A7%E5%92%8C%E7%9B%91%E7%9D%A3&amp;dbv=2&amp;drs=1&amp;pcs=1889x933&amp;pss=1889x1681&amp;cfv=0&amp;cpl=5&amp;chi=3&amp;cce=true&amp;cec=UTF-8&amp;tlm=1751868620&amp;prot=2&amp;rw=933&amp;ltu=https%3A%2F%2Fbulletin.cebpubservice.com%2FbiddingBulletin%2F2025-07-07%2F16727798.html%3Ftime__2652%3Deqmx9Dc7DQitDtD8%252BD%252FFnxBKe8lKG%253D%253DOaq4D&amp;ecd=1&amp;dft=0&amp;uc=800x600&amp;pis=-1x-1&amp;sr=800x600&amp;tcn=1755181308"></script>
+</div>
+<!-- 右侧悬浮广告三END -->
+<div style="width: 110px; position: fixed; font-size: 12px; top: 460px; right: 334.5px; display: block; z-index: 1000;" class="ad_R_four">
+	<img class="close_R_four" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874933',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script><div id="_qq7lodxm2y9"><iframe id="iframe5874933_0" name="iframe5874933_0" onload="___baidu_union_callback(3, '5874933_0', this);" src="about:blank" width="110" height="110" align="center,center" vspace="0" hspace="0" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" style="border:0;vertical-align:bottom;margin:0;width:110px;height:110px" allowtransparency="true"></iframe></div><script charset="utf-8" src="https://pos.baidu.com/mchm?di=5874933&amp;uuid=b82c2ff12b956dae&amp;dri=0&amp;dis=0&amp;dai=0&amp;ps=460x1739&amp;enu=encoding&amp;exps=110011&amp;ant=0&amp;psi=ca501ec398885229&amp;dcb=___adblockplus_&amp;dtm=SSP_JSONP&amp;dvi=0.0&amp;dci=-1&amp;dpt=none&amp;tpr=1755181307842&amp;ti=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0&amp;ari=2&amp;ver=0620&amp;vc=(function()%20%7B%0A%09%09%09var%20s%20%3D%20%22_%22%20%2B&amp;kws=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D&amp;dps=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%E4%B8%BA%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E5%92%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8F%90%E4%BE%9B%E5%B8%82%E5%9C%BA%E5%85%AC%E5%85%B1%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%EF%BC%8C%E5%AE%9E%E7%8E%B0%E5%B8%82%E5%9C%BA%E4%BF%A1%E6%81%AF%E6%B1%87%E9%9B%86%E3%80%81%E5%85%B1%E4%BA%AB%E3%80%81%E5%8A%A8%E6%80%81%E3%80%81%E5%85%AC%E5%BC%80%EF%BC%8C%E4%B8%BA%E8%B0%83%E6%8E%A7%E5%92%8C%E7%9B%91%E7%9D%A3&amp;dbv=2&amp;drs=1&amp;pcs=1889x933&amp;pss=1889x1681&amp;cfv=0&amp;cpl=5&amp;chi=3&amp;cce=true&amp;cec=UTF-8&amp;tlm=1751868620&amp;prot=2&amp;rw=933&amp;ltu=https%3A%2F%2Fbulletin.cebpubservice.com%2FbiddingBulletin%2F2025-07-07%2F16727798.html%3Ftime__2652%3Deqmx9Dc7DQitDtD8%252BD%252FFnxBKe8lKG%253D%253DOaq4D&amp;ecd=1&amp;dft=0&amp;uc=800x600&amp;pis=-1x-1&amp;sr=800x600&amp;tcn=1755181308"></script>
+</div>
+<!-- T4 -->
+<!-- 右侧悬浮广告四END -->
+
+<!--<div style="width:110px; position: fixed; font-size: 12px;top:100px!important;left: 40px;display: block;z-index: 1000; " class="ad_L_one">
+	<img class="close_L_one" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874933',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script>
+</div>-->
+<!-- 左侧悬浮广告一END -->
+
+<div style="width: 110px; position: fixed; font-size: 12px; left: 334.5px; display: block; z-index: 1000; top: 220px !important;" class="ad_L_two">
+	<img class="close_L_two" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<!-- 广告位：S2-公告公示详情-左侧广告位2 -->
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874926',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script><div id="_dwor1uuxqz8"><iframe id="iframe5874926_0" name="iframe5874926_0" onload="___baidu_union_callback(3, '5874926_0', this);" src="about:blank" width="110" height="110" align="center,center" vspace="0" hspace="0" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" style="border:0;vertical-align:bottom;margin:0;width:110px;height:110px" allowtransparency="true"></iframe></div><script charset="utf-8" src="https://pos.baidu.com/mchm?di=5874926&amp;uuid=e841872f5afd4f6b&amp;dri=0&amp;dis=0&amp;dai=0&amp;ps=220x40&amp;enu=encoding&amp;exps=110011&amp;ant=0&amp;psi=ca501ec398885229&amp;dcb=___adblockplus_&amp;dtm=SSP_JSONP&amp;dvi=0.0&amp;dci=-1&amp;dpt=none&amp;tpr=1755181307842&amp;ti=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0&amp;ari=2&amp;ver=0620&amp;vc=(function()%20%7B%0A%09%09%09var%20s%20%3D%20%22_%22%20%2B&amp;kws=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D&amp;dps=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%E4%B8%BA%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E5%92%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8F%90%E4%BE%9B%E5%B8%82%E5%9C%BA%E5%85%AC%E5%85%B1%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%EF%BC%8C%E5%AE%9E%E7%8E%B0%E5%B8%82%E5%9C%BA%E4%BF%A1%E6%81%AF%E6%B1%87%E9%9B%86%E3%80%81%E5%85%B1%E4%BA%AB%E3%80%81%E5%8A%A8%E6%80%81%E3%80%81%E5%85%AC%E5%BC%80%EF%BC%8C%E4%B8%BA%E8%B0%83%E6%8E%A7%E5%92%8C%E7%9B%91%E7%9D%A3&amp;dbv=2&amp;drs=1&amp;pcs=1889x933&amp;pss=1889x1681&amp;cfv=0&amp;cpl=5&amp;chi=3&amp;cce=true&amp;cec=UTF-8&amp;tlm=1751868620&amp;prot=2&amp;rw=933&amp;ltu=https%3A%2F%2Fbulletin.cebpubservice.com%2FbiddingBulletin%2F2025-07-07%2F16727798.html%3Ftime__2652%3Deqmx9Dc7DQitDtD8%252BD%252FFnxBKe8lKG%253D%253DOaq4D&amp;ecd=1&amp;dft=0&amp;uc=800x600&amp;pis=-1x-1&amp;sr=800x600&amp;tcn=1755181308"></script>
+</div>
+<!-- 左侧悬浮广告二END -->
+<div style="width: 110px; position: fixed; font-size: 12px; left: 334.5px; display: block; z-index: 1000; top: 340px !important;" class="ad_L_three">
+	<img class="close_L_three" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<!-- 广告位：S3-公告公示详情-左侧广告位3 -->
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874927',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script><div id="_01nhscvgv03t"><iframe id="iframe5874927_0" name="iframe5874927_0" onload="___baidu_union_callback(3, '5874927_0', this);" src="about:blank" width="110" height="110" align="center,center" vspace="0" hspace="0" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" style="border:0;vertical-align:bottom;margin:0;width:110px;height:110px" allowtransparency="true"></iframe></div><script charset="utf-8" src="https://pos.baidu.com/mchm?di=5874927&amp;uuid=cf8fc00e4a7fc10c&amp;dri=0&amp;dis=0&amp;dai=0&amp;ps=340x40&amp;enu=encoding&amp;exps=110011&amp;ant=0&amp;psi=ca501ec398885229&amp;dcb=___adblockplus_&amp;dtm=SSP_JSONP&amp;dvi=0.0&amp;dci=-1&amp;dpt=none&amp;tpr=1755181307842&amp;ti=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0&amp;ari=2&amp;ver=0620&amp;vc=(function()%20%7B%0A%09%09%09var%20s%20%3D%20%22_%22%20%2B&amp;kws=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D&amp;dps=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%E4%B8%BA%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E5%92%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8F%90%E4%BE%9B%E5%B8%82%E5%9C%BA%E5%85%AC%E5%85%B1%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%EF%BC%8C%E5%AE%9E%E7%8E%B0%E5%B8%82%E5%9C%BA%E4%BF%A1%E6%81%AF%E6%B1%87%E9%9B%86%E3%80%81%E5%85%B1%E4%BA%AB%E3%80%81%E5%8A%A8%E6%80%81%E3%80%81%E5%85%AC%E5%BC%80%EF%BC%8C%E4%B8%BA%E8%B0%83%E6%8E%A7%E5%92%8C%E7%9B%91%E7%9D%A3&amp;dbv=2&amp;drs=1&amp;pcs=1889x933&amp;pss=1889x1681&amp;cfv=0&amp;cpl=5&amp;chi=3&amp;cce=true&amp;cec=UTF-8&amp;tlm=1751868620&amp;prot=2&amp;rw=933&amp;ltu=https%3A%2F%2Fbulletin.cebpubservice.com%2FbiddingBulletin%2F2025-07-07%2F16727798.html%3Ftime__2652%3Deqmx9Dc7DQitDtD8%252BD%252FFnxBKe8lKG%253D%253DOaq4D&amp;ecd=1&amp;dft=0&amp;uc=800x600&amp;pis=-1x-1&amp;sr=800x600&amp;tcn=1755181309"></script>
+</div>
+<!-- 左侧悬浮广告三END -->
+<div style="width: 110px; position: fixed; font-size: 12px; left: 334.5px; display: block; z-index: 1000; top: 460px !important;" class="ad_L_four">
+	<img class="close_L_four" src="https://bulletin.cebpubservice.com//resource/ad/img/close.png" style="position: absolute;right: 0;cursor: pointer;opacity: 0.5;width: 10px;height: 10px;">
+	<script>
+		(function() {
+			var s = "_" + Math.random().toString(36).slice(2);
+			document.write('<div id="' + s + '"></div>');
+			(window.slotbydup=window.slotbydup || []).push({
+				id: '5874928',
+				container: s,
+				size: '110,110',
+				display: 'inlay-fix'
+			});
+		})();
+	</script><div id="_kpf487jwayo"><iframe id="iframe5874928_0" name="iframe5874928_0" onload="___baidu_union_callback(3, '5874928_0', this);" src="about:blank" width="110" height="110" align="center,center" vspace="0" hspace="0" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" style="border:0;vertical-align:bottom;margin:0;width:110px;height:110px" allowtransparency="true"></iframe></div><script charset="utf-8" src="https://pos.baidu.com/mchm?di=5874928&amp;uuid=6982325c1a26cbbe&amp;dri=0&amp;dis=0&amp;dai=0&amp;ps=460x40&amp;enu=encoding&amp;exps=110011&amp;ant=0&amp;psi=ca501ec398885229&amp;dcb=___adblockplus_&amp;dtm=SSP_JSONP&amp;dvi=0.0&amp;dci=-1&amp;dpt=none&amp;tpr=1755181307842&amp;ti=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0&amp;ari=2&amp;ver=0620&amp;vc=(function()%20%7B%0A%09%09%09var%20s%20%3D%20%22_%22%20%2B&amp;kws=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%2C%E6%8B%9B%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D&amp;dps=%E4%B8%AD%E5%9B%BD%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0%E4%B8%BA%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E5%92%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8F%90%E4%BE%9B%E5%B8%82%E5%9C%BA%E5%85%AC%E5%85%B1%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%EF%BC%8C%E5%AE%9E%E7%8E%B0%E5%B8%82%E5%9C%BA%E4%BF%A1%E6%81%AF%E6%B1%87%E9%9B%86%E3%80%81%E5%85%B1%E4%BA%AB%E3%80%81%E5%8A%A8%E6%80%81%E3%80%81%E5%85%AC%E5%BC%80%EF%BC%8C%E4%B8%BA%E8%B0%83%E6%8E%A7%E5%92%8C%E7%9B%91%E7%9D%A3&amp;dbv=2&amp;drs=1&amp;pcs=1889x933&amp;pss=1889x1688&amp;cfv=0&amp;cpl=5&amp;chi=3&amp;cce=true&amp;cec=UTF-8&amp;tlm=1751868620&amp;prot=2&amp;rw=933&amp;ltu=https%3A%2F%2Fbulletin.cebpubservice.com%2FbiddingBulletin%2F2025-07-07%2F16727798.html%3Ftime__2652%3Deqmx9Dc7DQitDtD8%252BD%252FFnxBKe8lKG%253D%253DOaq4D&amp;ecd=1&amp;dft=0&amp;uc=800x600&amp;pis=-1x-1&amp;sr=800x600&amp;tcn=1755181309"></script>
+</div>
+<!-- s4 -->
+<!-- 左侧悬浮广告四END -->
+
+<script type="text/javascript ">
+	//广告位位置调整
+	window.onload=function(){
+			ChengPostion()
+	}
+	window.onresize=function(){
+			ChengPostion()
+	}
+	function ChengPostion(){
+			var adLTwo=$(window).width()-1000
+				$(".ad_L_two").css({
+					left:adLTwo/2-110+"px"
+				})
+			var adLThree=$(window).width()-1000
+				$(".ad_L_three").css({
+					left:adLThree/2-110+"px"
+			})
+			var adRTwo=$(window).width()-1000
+				$(".ad_R_two").css({
+					right:adRTwo/2-110+"px"
+				})
+			var adRThree=$(window).width()-1000
+				$(".ad_R_three").css({
+					right:adRThree/2-110+"px"
+				})
+			var adLFour=$(window).width()-1000
+				$(".ad_L_four").css({
+					left:adLFour/2-110+"px"
+				})
+			var adRFour=$(window).width()-1000
+				$(".ad_R_four").css({
+					right:adRFour/2-110+"px"
+				})
+	}
+	/*首页右侧悬浮窗*/
+	$(function() {
+		$(".close_R_one").click(function() {
+			$(".ad_R_one").hide();
+		});
+		$(".close_R_two").click(function() {
+			$(".ad_R_two").hide();
+		});
+		$(".close_R_three").click(function() {
+			$(".ad_R_three").hide();
+		});
+		$(".close_R_four").click(function() {
+			$(".ad_R_four").hide();
+		});
+
+		$(".close_L_one").click(function() {
+			$(".ad_L_one").hide();
+		});
+		$(".close_L_two").click(function() {
+			$(".ad_L_two").hide();
+		});
+		$(".close_L_three").click(function() {
+			$(".ad_L_three").hide();
+		});
+		$(".close_L_four").click(function() {
+			$(".ad_L_four").hide();
+		});
+	});
+</script> 
+	     <style>
+.verify {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    display: none;
+}
+
+.dialog {
+  width: 410px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  font-size: 14px;
+}
+
+.verify .dialog h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: initial;
+}
+
+.form-group:last-child {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom:5px;
+  margin-left: 10px;
+}
+
+.form-control {
+  width: 185px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  float: left;
+  margin-top: 15px;
+}
+#code{
+  width: 115px;
+  float: left;
+  margin-left: 102px;
+}
+.label{
+  width: 90px;
+  float: left;
+  height: 37.6px;
+  line-height: 37.6px;
+  text-align:center;
+  margin-top: 15px;
+}
+.btn {
+  width: 110px;
+  height: 37px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+  margin-left: 6%;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  width: 50%;
+  margin: 0 auto;
+  display: block;
+}
+
+.btn-primary:hover {
+  background-color: #0069d9;
+}
+
+.btn-success {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+#sliderVerify {
+  width: 100%;
+  height: 50px;
+  margin-bottom: 20px;
+  background-color: #f5f5f5;
+  text-align: center;
+  line-height: 50px;
+  cursor: pointer;
+}
+.container {
+      width: 310px;
+      margin: 10px auto;
+}
+.cochain_info #container{
+    /*width: 680px;
+    margin: 10px auto;*/
+    padding: 30px 20px;
+    color: #606266;
+    font-size: 14px;
+    word-break: break-all;
+}
+.cochain_info .dialog{
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 9999;
+    top: 0;
+}
+    #msg {
+      width: 100%;
+      line-height: 40px;
+      font-size: 14px;
+      text-align: center;
+      height: 40px;
+    }
+    a:link,a:visited,a:hover,a:active {
+      margin-left: 100px;
+      color: #0366D6;
+    }
+    .dis_bg{
+      background: #b0e4bc
+    }
+    .dis_bg:hover{
+      background: #b0e4bc
+    }
+  .clearfix:after{
+      content:'.';
+      display:block;
+      height:0;
+      clear:both;
+      visibility: hidden;
+  }
+  .clearfix {zoom:1;}
+  .close,.cochain_info_close{
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    background-image: url('https://bulletin.cebpubservice.com/resource/Image_verification/images/blackclose.png');
+    background-size: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    position: absolute;
+    top: 5px;
+    right: 5px;  
+  }
+  /*// 上链start*/
+    .success{
+      background-color: #f0f9eb;
+        border: 1px solid #a3d18a;
+        color: #45af0c;   
+    }
+    #container header{
+        font-size: 20px;
+        padding: 20px;
+        border-radius: 5px;
+        text-align:center;
+        margin: auto auto 20px auto;
+    }
+    .cochain_info .dialog h2{
+        padding: 20px 20px 10px;
+        line-height: 24px;
+        font-size: 18px;
+        color: #303133;
+        font-weight: normal;
+    }
+    main{
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        padding: 10px;
+    }
+    main .left{
+        width: 100%;
+        line-height: 20px;
+    }
+    main .left>div{
+        width: 100%;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+        overflow: hidden;
+        margin-bottom: 10px;
+    }
+    main .left>div span{
+        display: inline-block;
+        float: left;
+        margin-right: 1%;
+        color: #444;
+        width: 15%;
+    }
+    main .left>div span:last-child {
+        width: 80%;
+        color: #979797;
+    }
+    main .left>div span{
+        display: inline-block;
+        float: left;
+        margin-right: 1%;
+    }
+/*// end*/
+  .el-button--text {
+    border-color: transparent;
+    color: #409eff;
+    background: 0 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .el-button {
+      display: inline-block;
+      line-height: 1;
+      white-space: nowrap;
+      cursor: pointer;
+      background: #fff;
+      color: #606266;
+      -webkit-appearance: none;
+      text-align: center;
+      box-sizing: border-box;
+      outline: 0;
+      margin: 0;
+      transition: .1s;
+      font-weight: 500;
+      padding: 12px 20px;
+      font-size: 14px;
+      border-radius: 4px;
+      height: 20px;
+      line-height: 20px;
+  }
+  .cochain_info{
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+    position: fixed;
+    justify-content: center;
+    align-items: center;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+  }
+  .check{
+    cursor: pointer;
+    background-image: url('https://bulletin.cebpubservice.com/resource/Image_verification/images/cochain.png');
+    background-size:18px;
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 28px;
+    display: inline-block;
+    display:none;
+	width: max-content;
+    font-size: 14px;
+    font-weight: bold;
+  }
+  .module{
+    display: block;
+    height: 1px;
+    width: 100%;
+    background-color: #dcdfe6;
+    position: relative;
+    margin-bottom: 12px !important;
+    margin-top: 12px;
+  }
+  .module-title {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .module-title p {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+  }
+  .padding_left{
+      padding-left: 32px;
+  }
+</style>
+<!-- 验证-->
+<div class="verify">
+  <div class="dialog">
+    <div class="close"></div>
+    <h2>上链查证</h2>
+    <form id="verifyForm" class="clearfix">
+      <div class="form-group clearfix">
+        <label for="buyerPhone" class="label">中国+86</label>
+        <input type="text" class="form-control" id="buyerPhone" placeholder="请输入手机号">
+      </div>
+      <div class="form-group clearfix">
+        <input type="text" class="form-control" id="code" placeholder="请输入短信验证码">
+        <button class="btn btn-success dis_bg" id="sendCode" disabled="">获取短信验证码</button>
+      </div>
+    </form>
+    <!-- <div id="sliderVerify"></div> -->
+    <div class="container">
+    <div id="captcha" style="position: relative; width: 310px; margin: 0px auto;"><canvas width="310" height="155"></canvas><div class="refreshIcon"></div><canvas width="63" height="155" class="block"></canvas><div class="sliderContainer" style="width: 310px;"><div class="sliderMask"><div class="slider"><span class="sliderIcon"></span></div></div><span class="sliderText">请按住滑块向右拖动</span></div></div>
+    <div id="msg"></div>
+  </div>
+    <button class="btn btn-primary" id="submit">提交</button>
+  </div>
+</div>
+<!-- 信息 -->
+<div class="cochain_info">
+  <div class="dialog" style="width: 900px;font-family:'Microsoft YaHei'">
+    <div class="cochain_info_close"></div>
+    <h2>上链信息（试运行）</h2>
+    <div id="container">
+      <header class="success"><span class="el-icon-success" style="margin-right: 10px;"></span>存证信息</header>
+      <main>
+        <div class="left">
+          <!-- <div><span>发布时间：</span><span id="opTime"></span></div> -->
+          <div class="module-title"><p>本地链账本信息</p></div>
+          <div class="padding_left"><span>公告公示名称：</span><span id="bulletinName"></span></div>
+          <div class="padding_left"><span>本地区块高度：</span><span id="blockHeight"></span></div>
+          <div class="padding_left"><span>本地交易hash：</span><span id="txHash"></span></div>
+          <div class="module"></div>
+          <div class="module-title"><p>行业链账本信息</p></div>
+          <div class="padding_left"><span>行业区块高度：</span><span id="gxlBlockHeight"></span></div>
+          <div class="padding_left"><span>行业交易hash：</span><span id="gxlTxHash"></span></div>
+          <div class="padding_left"><span>行业链上链时间：</span><span id="gxlOpTime"></span></div>
+          <div class="module"></div>
+         <!-- <div class="module-title"><p>司法链账本信息</p></div>
+          <div class="padding_left"><span>司法存证编号：</span><span id="tplTxHash"></span></div>
+          <div class="padding_left"><span>司法链存证时间：</span><span id="tplOpTime"></span></div>
+          <div class="module"> </div> -->
+          <div class="padding_left">
+            <span>存证证书：</span>
+            <span>
+              <button id="openCertificate" type="button" class="el-button el-button--text" style="padding: 0px;">
+                <span style="color: #4968d1;">查看存证证书<i class="el-icon-thumb" style="margin-left: 5px;"></i></span>
+              </button>
+            </span>
+          </div>
+        </div>
+      </main>
+    </div>
+    <span slot="footer" class="dialog-footer"></span>
+  </div>
+</div>
+<script src="https://bulletin.cebpubservice.com//resource/Image_verification/coco-message.min.js"></script>
+<script>
+	  // 1.禁用右键菜单
+      document.oncontextmenu = new Function("event.returnValue=false");
+      // 2.禁止键盘F12键
+      document.addEventListener("keydown", function(e) {
+               if (e.key == "F12") {
+                    e.preventDefault(); // 如果按下键F12,阻止事件
+               }
+      });
+if (!window.jigsaw) {
+  document.write('<script src="https://bulletin.cebpubservice.com//resource/Image_verification/jigsaw.min.js"><\/script>')
+}
+cocoMessage.config({
+    //配置全局参数    
+    duration: 10000,
+});
+
+var isSend = false
+var evUrl
+
+//时间格式化
+function rTime (date) {
+    let json_date = new Date(date).toJSON();
+    return new Date(new Date(json_date) + 8 * 3600 * 1000).toISOString().replace(/T/g, ' ').replace(/\.[\d]{3}Z/, '')
+}
+$(document).ready(function() {
+  // var slider = new sliderVerif('#sliderVerify',{
+  //   sliderText: "请按住滑块向右拖动",// 滑块提示文字
+  //   succText: "验证通过",// 滑块完成提示文字
+  //   sliderTextColor: "#666",//滑块提示文字颜色
+  //   succTextColor: "#fff",//滑块完成提示文字颜色
+  //   fontSize: 1,//字体大小  数字/字符串 字符串可以带单位 ，数字默认单位 em
+  //   /**
+  //    * 盒子 样式
+  //    */
+  //   boxStyle: {
+  //       bg: "#e5e5e5",//背景颜色  颜色名称，RGB,RGBA,16进制
+  //       barBg: "#5abc3c",// 进度条 背景颜色   颜色名称，RGB,RGBA,16进制
+  //       radius: 0,//按钮圆角   数字/字符串  字符串可以带单位，同 border-radius
+  //       borderWidth: 0,//边框宽度  数字/字符串 字符串可以带单位
+  //       borderColor: "#333",//边框颜色  颜色名称，RGB,RGBA,16进制
+  //       borderStyle: "solid",//边框样式   同 css border-style 属性值
+  //   },
+  //   /**
+  //    * 按钮 样式
+  //    */
+  //   btnStyle: {
+  //       color: "#333",// 按钮 图标颜色   颜色名称，RGB,RGBA,16进制
+  //       succColor: "#5abc3c",//滑动完成 图标颜色    颜色名称，RGB,RGBA,16进制
+  //       bg: "#fff",//按钮背景颜色    颜色名称，RGB,RGBA,16进制
+  //       succBg: "#fff",//滑动完成 背景颜色    颜色名称，RGB,RGBA,16进制
+  //       radius: null,//按钮圆角   数字/字符串  字符串可以带单位，同 border-radius，不是数字和字符串，使用 boxStyle.radius
+  //       borderWidth: 1,//边框宽度  数字/字符串 字符串可以带单位
+  //       borderColor: "#e5e5e5",//边框颜色   颜色名称，RGB,RGBA,16进制
+  //       borderStyle: "solid",//边框样式   同 css border-style 属性值
+  //   },
+  //   // 是否监听屏幕变化，自动修改响应式样式
+  //   isResizeAutoStyle: false,
+  //   //返回状态方法
+  //   getCompleteState: (res) => {
+  //       isSend = true;
+  //        $('#sendCode').prop('disabled', false);
+  //   },
+  // });
+   var bulletinId=$('.mian_list_03').attr("index")//公告id
+   var bulletinType=$('.mian_list_03').attr("types")//公告id
+   $('#sendCode').prop('disabled', true);
+   $('#sendCode').addClass('dis_bg');
+   jigsaw.init({
+      el: document.getElementById('captcha'),
+      onSuccess: function() {
+        document.getElementById('msg').innerHTML = '验证成功！'
+        isSend = true
+        $('#sendCode').prop('disabled', false);
+        $('.btn').removeClass('dis_bg')
+      },
+      onFail: cleanMsg,
+      onRefresh: cleanMsg
+    })
+    function cleanMsg() {
+      document.getElementById('msg').innerHTML = ''
+    }
+//附件链接
+  $.ajax({
+        type: "get",
+        cache: false,
+        url: 'https://custominfo.cebpubservice.com/cutominfoapi/getBulletinAttachmentUrl?bulletinId='+bulletinId+'&interfaceSource=1',
+        success: function (res) {
+		    var ciphertext = $.trim(res);
+            var data=JSON.parse(decryptByDES(ciphertext,strKey()))
+			if(data.data){
+			    $('#annex').show();
+				console.log('data',data.data)
+				$('#annex_id').click(function(){
+					window.open(data.data,'_blank')
+				})
+			}else{
+				$('#annex').hide();
+			}
+        },
+        error: function (e) {
+          return
+        }
+  })
+  $('#sendCode').click(function(event) {
+    event.preventDefault();
+    var buyerPhone = $('#buyerPhone').val();
+    var phoneReg = /^1[3456789]\d{9}$/;
+    if (phoneReg.test(buyerPhone)) {
+      if(isSend != true){
+          cocoMessage.error("请先完成滑块验证!", 4000); //loading可以选择是否展示关闭按钮 
+        return false
+      }else{
+        $('#sendCode').prop('disabled', false);
+      }
+      // 短信发送
+      $.ajax({
+        type: "post",
+        cache: false,
+        url: 'https://custominfo.cebpubservice.com/cutominfoapi/registersms',
+        data:{
+          'mobile':$('#buyerPhone').val().trim()
+        },
+        success: function (res) {
+            var ciphertext = $.trim(res);
+            var data=JSON.parse(decryptByDES(ciphertext,strKey()))
+            if(data.data.SendResult == '1'){
+                var div = document.createElement("div");
+                div.innerText = "短信发送成功!";
+                cocoMessage.success(div,3000); //duration为0时显示关闭按钮
+                $('#sendCode').prop('disabled', true);
+                $('#sendCode').addClass('dis_bg');
+                var codeText = 60;
+                var codeTextSpan = '秒后重新发送';
+                var timer = setInterval(function() {
+                  codeText--;
+                  if (codeText == 0) {
+                    clearInterval(timer);
+                    codeText = '获取短信验证码';
+                    codeTextSpan = '';
+                    $('#sendCode').prop('disabled', false);
+                    $('.btn').removeClass('dis_bg')
+                  }
+                  $('#sendCode').text(codeText + codeTextSpan);
+                }, 1000);
+            }
+        },
+        error: function (e) {
+          return
+        }
+      })
+    } else {
+      if (buyerPhone) {
+        cocoMessage.error("您输入的手机号错误，请重新输入!", 4000); //loading可以选择是否展示关闭按钮 
+      } else {
+        cocoMessage.error("请输入手机号!", 4000); //loading可以选择是否展示关闭按钮 
+      }
+    }
+  });
+  //提交
+  $('#submit').click(function() {
+    var buyerPhone = $('#buyerPhone').val().trim();
+    var code = $('#code').val().trim();
+    // 校验手机号和验证码
+      $.ajax({
+        type: "get",
+        cache: false,
+        url: 'https://custominfo.cebpubservice.com/cutominfoapi/verifyRegisterSms/mobile/'+buyerPhone+'/code/'+code,
+        success: function (res) {
+          var ciphertext = $.trim(res);
+          var data=JSON.parse(decryptByDES(ciphertext,strKey()))
+          if(data.data){
+              var div = document.createElement("div");
+              div.innerText = "提交成功!";
+              cocoMessage.success(div,3000); //duration为0时显示关闭按钮
+              var cochainTesting = {}
+              cochainTesting.status = 'success';
+              cochainTesting.phoneNumber = buyerPhone
+              const key = "cochainTesting";  
+              const value = JSON.stringify(cochainTesting);  
+              // 设置数据和过期时间  
+              const now = new Date().getTime();  
+              // 计算过期时间戳（单位：毫秒）  
+              const expirationTime = now + 7 * 24 * 60 * 60 * 1000;  
+              localStorage.setItem(key, value);  
+              localStorage.setItem(key + "_expiration", expirationTime);  
+              $('.verify').hide();
+              $('.cochain_info').css({
+                'display':'flex'
+              });
+          }else{
+            cocoMessage.error("验证码不正确或已经过期请重发!", 4000); //loading可以选择是否展示关闭按钮 
+          }
+        },
+        error: function (e) {
+          return
+        }
+      })
+  });
+  //关闭
+  $('.close').click(function() {
+    $(".refreshIcon").click();
+    $('.verify').hide();
+  });
+  $('.cochain_info_close').click(function() {
+    $('.cochain_info').hide();
+  });
+  // 打开
+  $('#check').click(function() {
+    const key = "cochainTesting";  
+    // 检查并删除过期数据  
+    const currentTime = Date.now();  
+    const expirationKey = key + "_expiration";  
+    if (localStorage.getItem(expirationKey) && currentTime > localStorage.getItem(expirationKey)) {  
+      localStorage.removeItem(key);  
+      localStorage.removeItem(expirationKey);  
+    }
+    var cochainTesting = window.localStorage.getItem('cochainTesting');
+    if (JSON.parse(cochainTesting)) {
+      // 记录查询凭证手机号
+      var type
+       switch (bulletinType) {
+            case "88":
+              // type = '招标公告';
+              type = 0
+              break;
+            case "90":
+              // type = '中标公告';
+              type = 3
+              break;
+            case "91":
+              // type = '候选人公告';
+              type = 2
+              break;
+            case "92":
+              // type = '资审公告';
+              type = 1
+              break;
+            case "89":
+              // type = '更正公告';
+              type = 4
+              break;
+      }
+      var userVerifyEntity ={
+          'mobile':JSON.parse(cochainTesting).phoneNumber,//手机号
+          'bulletinId':bulletinId,//公告id
+          'bulletinType':type,//类型
+          'source':1//来源
+      }
+      $.ajax({
+        type: "post",
+        cache: false,
+        contentType: "application/json; charset=utf-8",
+        url: 'https://custominfo.cebpubservice.com/cutominfoapi/addUserVerify',
+        data: JSON.stringify(userVerifyEntity), //将json对象转为json字符串
+        dataType: "json",　//表示接受的数据为json类型
+        success: function (res) {
+            var ciphertext = $.trim(res);
+            var data=JSON.parse(decryptByDES(ciphertext,strKey()))
+            if(data.data.SendResult == '1'){
+                var div = document.createElement("div");
+                div.innerText = "短信发送成功!";
+                cocoMessage.success(div,3000); //duration为0时显示关闭按钮
+                $('#sendCode').prop('disabled', true);
+                $('#sendCode').addClass('dis_bg');
+                var codeText = 60;
+                var codeTextSpan = '秒后重新发送';
+                var timer = setInterval(function() {
+                  codeText--;
+                  if (codeText == 0) {
+                    clearInterval(timer);
+                    codeText = '获取短信验证码';
+                    codeTextSpan = '';
+                    $('#sendCode').prop('disabled', false);
+                    $('.btn').removeClass('dis_bg')
+                  }
+                  $('#sendCode').text(codeText + codeTextSpan);
+                }, 1000);
+            }
+        },
+        error: function (e) {
+          return
+        }
+      })
+      $('.cochain_info').css({
+        'display':'flex'
+      });
+    }else{
+      $('.verify').css({
+        'display':'flex'
+      });
+    }
+  });
+  // 查看证书
+  $('#openCertificate').click(function(){
+      // var url ='https://chain.cebpubservice.com'+'/gateway'+evUrl.split('/gateway')[1] //测试拼接地址
+    // https://chain.cebpubservice.com/gateway/zz-platform/proof/letter/0x178e88dde31b63e45201cc13b88e4653739497beeecb56e4640321444bf9356f
+      $.ajax({
+        type: "get",
+        cache: false,
+        url:evUrl,//url
+        success: function (res) {
+          if(res.data.pdfUrl){
+            // var url ='https://chain.cebpubservice.com'+'/pdf/'+res.data.pdfUrl.split('pdf/')[1]//测试拼接地址
+            window.open(res.data.pdfUrl)
+            // window.open(url)
+          }else{
+            $('#check').hide();
+            cocoMessage.error("暂无存证证书!", 4000); //loading可以选择是否展示关闭按钮 
+          }
+        },
+        error: function (e) {
+          return
+        }
+      })
+  })
+  function encryptByDES(message, key) {
+      var keyHex = CryptoJS.enc.Utf8.parse(key);
+      var encrypted = CryptoJS.DES.encrypt(message, keyHex, {
+          mode: CryptoJS.mode.ECB,
+          padding: CryptoJS.pad.Pkcs7
+      });
+      return encrypted.toString();
+  }
+
+  function decryptByDES(ciphertext, key) {
+      var keyHex = CryptoJS.enc.Utf8.parse(key);
+      // direct decrypt ciphertext
+      var decrypted = CryptoJS.DES.decrypt({
+        ciphertext: CryptoJS.enc.Base64.parse(ciphertext)
+      }, keyHex, {
+        mode: CryptoJS.mode.ECB,
+        padding: CryptoJS.pad.Pkcs7
+      });
+      return decrypted.toString(CryptoJS.enc.Utf8);
+  }
+
+  function strKey(){
+    var key=$.trim("1qaz@wsx3e");
+    return key
+  }
+
+  $.ajax({
+    type: "get",
+    cache: false,
+    url: 'https://custominfo.cebpubservice.com/cutominfoapi/getSpecialColumnBulletinChainInfo?bulletinId=' + bulletinId,
+    success: function (res) {
+      var ciphertext = $.trim(res);
+      var data=JSON.parse(decryptByDES(ciphertext,strKey()))
+      if(!data.data){
+        $('#check').hide();
+      }else{
+        $('#check').show();
+      }
+      if(data.data.isSuccess == '0'){
+        $('#bulletinName').html($('.mian_list_02 h3').text());
+        $('#opTime').html(data.data.opTime);
+        $('#blockHeight').html(data.data.blockHeight);
+        $('#txHash').html(data.data.txHash);
+        $('#gxlBlockHeight').html(data.data.gxlBlockHeight);
+        $('#gxlTxHash').html(data.data.gxlTxHash);
+        $('#gxlOpTime').html(data.data.gxlOpTime);
+        $('#tplTxHash').html(data.data.tplTxHash);
+        $('#tplOpTime').html(data.data.tplOpTime);  
+        evUrl = data.data.evUrl
+      }else{
+        $('#check').hide();
+        cocoMessage.error("暂无上链数据!", 4000); //loading可以选择是否展示关闭按钮 
+      }
+    },
+    error: function (e) {
+      return
+    }
+  })
+});
+</script><script src="https://bulletin.cebpubservice.com//resource/Image_verification/jigsaw.min.js"></script>
+
+
+ 
+
+
+</body></html>

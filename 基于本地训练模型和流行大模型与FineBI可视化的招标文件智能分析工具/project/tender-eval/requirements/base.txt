@@ -1,0 +1,15 @@
+selenium==4.*
+undetected-chromedriver
+lxml
+parsel
+beautifulsoup4
+requests
+html5lib
+tenacity
+python-dateutil
+SQLAlchemy>=2.0
+PyMySQL
+python-dotenv
+loguru
+fastapi
+uvicorn[standard]
